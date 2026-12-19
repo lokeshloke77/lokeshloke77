@@ -1,6 +1,6 @@
 # Hi, I'm Lokesh <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32">
 
-**Data Science & Machine Learning Enthusiast** building practical, end-to-end solutions with Python.
+**Data Science & Machine Learning Enthusiast**
 
 <p align="left">
   <a href="https://github.com/lokeshloke77">
@@ -13,26 +13,13 @@
 
 ## About Me
 
-- Building machine learning projects that turn raw data into useful predictions
-- Interested in Python, data analysis, predictive modeling, and applied AI
-- Exploring better data pipelines, model evaluation, and web-based ML applications
-- Open to learning, collaboration, and meaningful project opportunities
+- Interested in data science, machine learning, and Python development
+- Learning to analyze data and build practical solutions
+- Open to learning and collaboration
 
-## Featured Project
+## Skills
 
-### [Credit Card Customer Churn Prediction](https://github.com/lokeshloke77/exl-credit-churn-analysis)
-
-An end-to-end machine learning project that predicts customer churn and helps identify at-risk credit card customers.
-
-- Random Forest classification model
-- 18 engineered features
-- Accuracy, precision, and recall-based evaluation
-- Single-customer and batch prediction workflows
-- Interactive Streamlit interface
-- MySQL data loading and CSV export support
-- Data preprocessing and model persistence
-
-**Tech:** `Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit` `MySQL` `Plotly` `Joblib`
+`Python` `Pandas` `NumPy` `Scikit-learn` `SQL`
 
 ## GitHub Analytics
 
@@ -49,14 +36,6 @@ An end-to-end machine learning project that predicts customer churn and helps id
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,anaconda,pytorch,mysql,git,github,vscode&perline=7" alt="Technology skills">
-</p>
-
-## Let's Connect
-
-<p align="left">
-  <a href="https://github.com/lokeshloke77">
-    <img src="https://img.shields.io/badge/GitHub-lokeshloke77-181717?style=for-the-badge&logo=github" alt="GitHub profile">
-  </a>
 </p>
 
 <div align="center">
